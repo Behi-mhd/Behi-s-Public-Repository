@@ -19,10 +19,19 @@ This repository is my training ground for exploring Machine Learning. It contain
 - **Libraries:** `pandas`, `numpy`, `scikit-learn`, `matplotlib`, `seaborn`
 - **Environment:** Jupyter Notebook / local scripts
 
-##  Getting Started
+## Contributions & Feedback
 
+This is a personal learning repository, but I would be happy to hear your thoughts and comments! Suggestions, feedback, or ideas are always welcome. Feel free to open an issue or reach out by email.
+
+## Contact
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/behdad-mahdavi)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:behdad.mhd16@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/behdad-mahdavi/)
+
+##  Getting Started
 Clone the repository and explore locally:
 
 ```bash
 git clone https://github.com/behdad-mahdavi/My-ML-Training-Repository.git
 cd My-ML-Training-Repository
+
